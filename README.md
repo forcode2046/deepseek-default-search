@@ -2,11 +2,11 @@
 
 > 把浏览器地址栏变成 DeepSeek 提问框：输入问题回车，自动打开 `chat.deepseek.com`、把问题填入输入框并发送，随后地址栏变成 `https://chat.deepseek.com/a/chat/s/<uuid>` 这样的会话链接。
 
-一个开箱即用的 **Chrome / Edge / 狐猴浏览器** 扩展（Manifest V3），把 DeepSeek 网页版（免费）变成你的默认搜索引擎。
+一个开箱即用的 **Chrome / Edge** 扩展（Manifest V3），把 DeepSeek 网页版（免费）变成你的默认搜索引擎。
 
 - 无需 API Key，用的是 DeepSeek 网页版免费对话
 - 不收集、不上传任何数据，只在 `chat.deepseek.com` 页面内运行
-- 已在安卓电视盒子狐猴浏览器（Chromium 110）实测通过；桌面 Chrome / Edge 基于同一套 Chromium 扩展机制，按下方教程安装即可
+- 已在 Chromium 内核浏览器实测通过；桌面 Chrome / Edge 按下方教程安装即可
 
 ---
 
@@ -16,7 +16,6 @@
 - [工作原理](#工作原理)
 - [安装教程](#安装教程)
   - [桌面 Chrome / Edge（Windows、macOS、Linux）](#桌面-chrome--edgewindowsmacoslinux)
-  - [狐猴浏览器（安卓 / 电视盒子）](#狐猴浏览器安卓--电视盒子)
 - [设置为默认搜索引擎](#设置为默认搜索引擎)
   - [Chrome / Edge 桌面](#chrome--edge-桌面)
   - [不修改默认搜索的临时用法](#不修改默认搜索的临时用法)
@@ -78,17 +77,6 @@
 > ⚠️ 不要直接把 `.crx` 拖进 Chrome —— Chrome 会拦截商店外扩展。请使用上面的「加载已解压」方式。
 
 > 每次启动浏览器可能会提示「请停用以开发者模式运行的扩展程序」，点「保留」即可，这是开发者模式的正常提示。
-
-### 狐猴浏览器（安卓 / 电视盒子）
-
-狐猴浏览器等支持 Chrome 扩展的 Android 浏览器可以直接安装 CRX：
-
-1. 自行打包一个 CRX（本仓库不提供签名私钥，打包方法见[开发者指南](#开发者指南)），或使用你信任的构建产物。
-2. 把 `.crx` 文件传到手机/电视的 `Download/` 目录。
-3. 打开浏览器，访问 `chrome://extensions`，点「**加载 CRX/ZIP**」。
-4. 选择文件管理器 → 进入 `Download/` → 选中 `.crx` → 安装。
-5. **安装后不会自动启用**：找到「DeepSeek 默认搜索」，点右侧开关打开；若弹出「需要更多权限」，点「确定」。
-6. 刷新或重新打开 `chat.deepseek.com` 页面，扩展即生效。
 
 ## 设置为默认搜索引擎
 
@@ -198,7 +186,7 @@ google-chrome --pack-extension=deepseek-search --pack-extension-key=deepseek-sea
 ### v1.0.0（2026-12-08）
 
 - 首个版本：地址栏 `?q=` 自动填入并点击发送、未登录暂存补发、popup 使用说明。
-- 实测环境：小米电视盒子狐猴浏览器（Chromium 110）端到端通过（自动填入、点击发送、生成会话链接）。
+- 实测环境：Chromium 内核浏览器端到端通过（自动填入、点击发送、生成会话链接）。
 
 ## License
 
