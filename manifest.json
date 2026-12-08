@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "DeepSeek 默认搜索",
+  "version": "1.0.0",
+  "description": "在地址栏输入问题后，自动打开 chat.deepseek.com 并把问题发送给 DeepSeek（免费网页版）。",
+  "action": {
+    "default_title": "DeepSeek 默认搜索",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://chat.deepseek.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.deepseek.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

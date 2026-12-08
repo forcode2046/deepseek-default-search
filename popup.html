@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { margin: 0; width: 320px; padding: 14px 16px 16px; font: 13px/1.65 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #1f2328; background: #fff; }
+  h1 { font-size: 15px; margin: 0 0 4px; }
+  .sub { color: #6b7280; font-size: 12px; margin-bottom: 12px; }
+  .step { display: flex; gap: 8px; margin-bottom: 10px; }
+  .n { flex: 0 0 18px; height: 18px; border-radius: 9px; background: #4d6bfe; color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; font-size: 12px; word-break: break-all; }
+  .tip { margin-top: 12px; padding: 8px 10px; background: #f5f7ff; border: 1px solid #e0e6ff; border-radius: 8px; font-size: 12px; color: #33407a; }
+</style>
+</head>
+<body>
+  <h1>DeepSeek 默认搜索</h1>
+  <div class="sub">地址栏直接问 DeepSeek，自动发送、自动得到会话链接</div>
+
+  <div class="step"><span class="n">1</span><div>打开 <b>设置 → 搜索引擎 → 管理搜索引擎</b>，点「添加」：<br>
+    名称 <code>DeepSeek</code>，快捷字词 <code>ds</code>，网址 <code>https://chat.deepseek.com/?q=%s</code></div></div>
+  <div class="step"><span class="n">2</span><div>在该条目右侧「⋮」里选 <b>设为默认</b>；之后地址栏输入问题回车即可。</div></div>
+  <div class="step"><span class="n">3</span><div>不想改动默认搜索时，也可以输入 <code>ds</code> 按 <b>Tab</b>，再输入问题回车。</div></div>
+
+  <div class="tip">首次使用请先在浏览器里登录 chat.deepseek.com。若在未登录状态搜索，本扩展会暂存问题，登录后自动补发（10 分钟内有效）。</div>
+</body>
+</html>
