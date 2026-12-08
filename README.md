@@ -6,7 +6,7 @@
 
 - 无需 API Key，用的是 DeepSeek 网页版免费对话
 - 不收集、不上传任何数据，只在 `chat.deepseek.com` 页面内运行
-- 已在桌面 Chrome 与安卓电视盒子（狐猴浏览器，Chromium 110）实测通过
+- 已在安卓电视盒子狐猴浏览器（Chromium 110）实测通过；桌面 Chrome / Edge 基于同一套 Chromium 扩展机制，按下方教程安装即可
 
 ---
 
@@ -64,8 +64,10 @@
 ### 桌面 Chrome / Edge（Windows、macOS、Linux）
 
 1. **下载源码**：在本仓库页面点 `Code` → `Download ZIP`，或从 Releases 下载 zip。
-2. **解压**：解压后得到 `deepseek-default-search-main/` 文件夹（里面应直接能看到 `manifest.json`）。
-   - 如果解压后是双层目录，进入直到看见 `manifest.json` 那一层。
+2. **解压**：解压后找到**直接包含 `manifest.json`** 的文件夹。
+   - 从 GitHub `Code → Download ZIP` 下载的源码包，解压后是 `deepseek-default-search-main/`；
+   - 从 Releases 下载的 zip，解压后是 `deepseek-search/`；
+   - 如果多套了一层目录，进入直到看见 `manifest.json` 那一层为准。
 3. **打开扩展管理页**：
    - Chrome：地址栏输入 `chrome://extensions/`
    - Edge：地址栏输入 `edge://extensions/`
@@ -196,7 +198,7 @@ google-chrome --pack-extension=deepseek-search --pack-extension-key=deepseek-sea
 ### v1.0.0（2026-12-08）
 
 - 首个版本：地址栏 `?q=` 自动填入并点击发送、未登录暂存补发、popup 使用说明。
-- 实测环境：桌面 Chrome 与小米电视盒子狐猴浏览器（Chromium 110）均通过。
+- 实测环境：小米电视盒子狐猴浏览器（Chromium 110）端到端通过（自动填入、点击发送、生成会话链接）。
 
 ## License
 
